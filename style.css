@@ -1,0 +1,121 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.Navbar{
+    margin-left: 20vh;
+    position: relative;
+}
+
+/* .logo {
+  background: url(./asset/logo.png) no;
+  height: 20px;
+  width: 100px;
+} */
+
+.logo {
+    background: url(./asset/logo.png) no-repeat;
+    position: absolute;
+    left: 45px;
+    margin-top: 20px;
+    /* top: 1px; */
+    background-size: contain;  
+    height: 20vh;            
+    width: 15vw;            
+         
+}
+
+
+.nav{
+    margin-right: 45vh;
+}
+
+.nav-link{
+    color: rgb(0, 0, 0);
+    font-weight:bold;
+}
+
+.button{
+  border: 1px solid rgba(0, 0, 0, 0.199);
+  border-radius: 3px;
+  background-color: rgba(0, 0, 0, 0);
+  padding: 4px;
+  font-size: 14px;
+}
+
+.form-control {
+    border: none !important;
+    box-shadow: none !important;
+} 
+
+
+.img{
+    height: 18vh;
+    width: 30.5vh;
+}
+
+.top{
+    margin-top: 80px;
+    margin-left: 20vh;
+}
+
+.ms{
+    margin-left: 20vh;
+}
+
+.image{
+    height: 20vh;
+}
+
+.btn-2{
+  padding: 15px;
+  background-color: #14bef0;
+  color: white;
+  border: none;
+  border-radius: 5px;
+}
+
+.testimonial-section {
+
+  padding: 80px 0;
+  text-align: center;
+}
+
+.testimonial-text {
+  max-width: 700px;
+  margin: 20px auto;
+  font-size: 18px;
+  color: #333;
+}
+
+.user-name {
+  margin-top: 15px;
+  font-weight: 500;
+}
+
+.carousel-indicators [data-bs-target] {
+  background-color: #999;
+}
+
+.carousel-indicators .active {
+  background-color: #4caf50;
+}
+
+.footer_section{
+  background-color: #f8f8fb;
+
+}
+
+.footer-img{
+    height: 50vh;
+}
+
+.google{
+  height: 40px;
+}
+
+.footer{
+  background-color: #28328c;
+}

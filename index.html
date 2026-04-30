@@ -1,0 +1,543 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Healthly</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css"
+        integrity="sha512-1cK78a1o+ht2JcaW6g8OXYwqpev9+6GqOkz9xmBN9iUUhIndKtxwILGWYOSibOKjLsEdjyjZvYDq/cZwNeak0w=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" href="./style.css" />
+
+
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg">
+        <div class="container-fluid" data-aos="fade-down">
+            <div class="logo"></div>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav ms-auto mb-2 nav ms-5">
+                    <li class="nav-item">
+                        <a class="nav-link" aria-current="page" href="#Home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#doctors">Top doctors</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#appointment">Book appointment</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#Testimonials">Testimonials</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+
+                <ul class="navbar-nav me-auto mb-2">
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            For corporate
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li>
+                                <a class="dropdown-item" href="#">Health & wellness plans</a>
+                            </li>
+                            <li><a class="dropdown-item" href="#">Group insurance</a></li>
+                            <li>
+                                <hr class="dropdown-divider" />
+                            </li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            security & help
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Data security</a></li>
+                            <li><a class="dropdown-item" href="#">Help</a></li>
+                            <li>
+                                <hr class="dropdown-divider" />
+                            </li>
+                        </ul>
+                    </li>
+                    <button class="btn btn-outline-dark">log in/sign up</button>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <hr class="mt-1" />
+
+    <section id="Home">
+        <div class="container mt-4" data-aos="flip-right">
+            <div class="row justify-content-center">
+                <div class="col-md-6 me-5">
+                    <div class="input-group shadow-sm">
+                        <input type="text" class="form-control"
+                            placeholder="Search doctors,  clinics, hospitals, etc." />
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="container" data-aos="zoom-in">
+            <div class="row mt-5">
+                <div class="col-md-3">
+                    <div class="card" style="width: 18rem">
+                        <img src="./asset/doctor-1.jpg" class="card-img-top" alt="instant video" />
+                        <div class="card-body">
+                            <h5 class="card-title text-center">
+                                instant video <br />
+                                consultation
+                            </h5>
+                            <p>connect with 60 seconds</p>
+                            <p class="card-text"></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="card" style="width: 18rem">
+                        <img class="img card-img-top" src="./asset/doctor_1.webp" alt="instant video" />
+                        <div class="card-body">
+                            <h5 class="card-title text-center">
+                                Find doctors near <br />
+                                you
+                            </h5>
+                            <p>confirmed appointments</p>
+                            <p class="card-text"></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="card" style="width: 18rem">
+                        <img src="./asset/labtests.jpg" class="card-img-top" alt="instant video" />
+                        <div class="card-body">
+                            <h5 class="card-title text-center">lab tests</h5>
+                            <p>safe and trusted lab tests</p>
+
+                            <p class="card-text"></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="card" style="width: 18rem">
+                        <img src="./asset/surgeries.jpg" class="card-img-top" alt="instant video" />
+                        <div class="card-body">
+                            <h5 class="card-title text-center">surgeries <br /></h5>
+                            <p>safe and trusted surgery centers</p>
+                            <p class="card-text"></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="doctors">
+        <h4 class="top">Consult top doctors online for any health concern</h4>
+        <p class="ms">
+            Private online consultations with verified doctors in all specialists
+        </p>
+
+        <div class="container" data-aos="zoom-out-down">
+            <div class="row ms-5 text-center">
+                <div class="col-md-2">
+                    <img class="image mt-5" src="./asset/doubts.png" alt="" />
+                    <p class="top-doctors">
+                        Period doubts or <br />
+                        pregnancy
+                    </p>
+                </div>
+
+                <div class="col-md-2">
+                    <img class="image mt-5" src="./asset/Acne.png" alt="" />
+                    <p>
+                        acne pimples or <br />
+                        skin issues
+                    </p>
+                </div>
+
+                <div class="col-md-2">
+                    <img class="image mt-5" src="./asset/performance.svg" alt="" />
+                    <p>
+                        performance <br />
+                        issues in bed
+                    </p>
+                </div>
+
+                <div class="col-md-2">
+                    <img class="image mt-5" src="./asset/coughing.png" alt="" />
+                    <p>
+                        cold cough or <br />
+                        fever
+                    </p>
+                </div>
+
+                <div class="col-md-2">
+                    <img class="image mt-5" src="./asset/child.svg" alt="" />
+                    <p>
+                        child not feeling <br />
+                        well
+                    </p>
+                </div>
+
+                <div class="col-md-2">
+                    <img class="image mt-5" src="./asset/depression.png" alt="" />
+                    <p>
+                        depression or <br />
+                        anxiety
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="appointment">
+        <h4 class="top">Book an appointment for an in-clinic consultation</h4>
+        <p class="ms">Find experienced doctors across all specialties</p>
+
+        <div class="container" data-aos="fade-down" data-aos-easing="linear" data-aos-duration="1500">
+            <div class="row mt-5">
+                <div class="col-md-3">
+                    <img class="img-fluid" src="./asset/dentist.jpg" alt="" />
+                    <h5 class="mt-2">Dentist</h5>
+                    <p>Teething troubles? schedule a dental checkup</p>
+                </div>
+
+                <div class="col-md-3">
+                    <img class="img-fluid" src="./asset/gynecologist.jpg" alt="" />
+                    <h5 class="mt-2">gynecologist/obstetrician</h5>
+                    <p>
+                        Explore for women's health,pregnancy and infertility treatments
+                    </p>
+                </div>
+
+                <div class="col-md-3">
+                    <img class="img-fluid" src="./asset/dietitian.jpg" alt="" />
+                    <h5 class="mt-2">dietitian/nutrition</h5>
+                    <p>
+                        Get guidance on eating right,weight management and sports
+                        nutrition
+                    </p>
+                </div>
+
+                <div class="col-md-3">
+                    <img class="img-fluid" src="./asset/physiotherapist.jpg" alt="" />
+                    <h5 class="mt-2">physiotherapist</h5>
+                    <p>Pulled a muscle? Get it treated by a trained physiotherapist</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <hr class="mt-4" />
+
+    <section>
+        <div class="container" data-aos="flip-left" data-aos-easing="ease-out-cubic" data-aos-duration="2000">
+            <div class="row">
+                <div class="col-md-6">
+                    <h2 class="mt-5 ms-5">
+                        Read top articles from <br />
+                        health experts
+                    </h2>
+                    <p class="ms-5">
+                        Health articles that keep you informed about good <br />
+                        health practices and achieve your goals.
+                    </p>
+
+                    <button class="ms-5 mt-4 btn-2">See all articles</button>
+                </div>
+                <div class="col-md-3 mt-5">
+                    <img class="img-fluid" src="./asset/corona.jpeg" alt="" />
+                    <p class="mt-2">CORONAVIRUS</p>
+                    <h6>12 coronavirus myths and facts that you should be aware of</h6>
+                    <p>Dr.Diana Borgio</p>
+                </div>
+
+                <div class="col-md-3 mt-5">
+                    <img class="img-fluid" src="./asset/vitamins.jpeg" alt="" />
+                    <p class="mt-2">VITAMINS AND SUPPLEMENTS</p>
+                    <h6>
+                        Eating right to build immunity against cold and viral infections
+                    </h6>
+                    <p>Dr.Diana Borgio</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <hr class="mt-4" />
+
+    <section class="testimonial-section" id="Testimonials">
+        <div class="container" data-aos="fade-up" data-aos-anchor-placement="center-bottom">
+            <h3 class="mb-4">What our users have to say</h3>
+
+            <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="0"
+                        class="active"></button>
+                    <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="1"></button>
+                    <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="2"></button>
+                </div>
+
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <p class="testimonial-text">
+                            Very helpful. Far easier than doing same things on computer.
+                            Allows quick and easy search with speedy booking. Even maintains
+                            history of doctors visited.
+                        </p>
+                        <div class="user-name">Jyothi Bhatia</div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <p class="testimonial-text">
+                            Very good app. Well thought out about
+                            booking/rescheduling/canceling an appointment. Also, Doctor's
+                            feedback mechanism is good and describes all the basics in a
+                            good way
+                        </p>
+                        <div class="user-name">Rahul Sharma</div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <p class="testimonial-text">
+                            Very easy to book,maintain history. Hassle free from older
+                            versions of booking appointment via telephone.. Thanks Practo
+                            for making it simple.
+                        </p>
+                        <div class="user-name">Sneha Kapoor</div>
+                    </div>
+                </div>
+
+                <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel"
+                    data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon bg-dark rounded-circle"></span>
+                </button>
+
+                <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel"
+                    data-bs-slide="next">
+                    <span class="carousel-control-next-icon bg-dark rounded-circle"></span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section class="footer_section" id="contact"  data-aos="fade-up" data-aos-anchor-placement="center-bottom>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <img class="footer-img mt-5 ms-5" src="./asset/footer_image (1).png" alt="" />
+                </div>
+
+                <div class="col-md-6 mt-5">
+                    <h3>Download the Healthly app</h3>
+                    <p class="mt-3">
+                        Access video consultation with India’s top doctors on the Practo
+                        app. <br />
+                        Connect with doctors online, available 24/7, from the comfort of
+                        <br />
+                        your home.
+                    </p>
+
+                    <h5 class="mt-5">Get the link to download the app</h5>
+                    <div class="input-group shadow-sm">
+                        <input type="number" class="form-control" placeholder="+91 |Enter phone number" />
+                    </div>
+
+                    <img class="google mt-4" src="./asset/google_play.png" alt="" />
+                    <img class="google mt-4" src="./asset/apple_store.png" alt="" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <footer class="footer text-white pt-5 pb-3">
+            <div class="container">
+                <div class="row">
+
+                    <div class="col-md-2">
+                        <h6 class="fw-bold">Healthly</h6>
+                        <ul class="list-unstyled">
+                            <li>
+                                <a href="#" class="text-white text-decoration-none">About</a>
+                            </li>
+                            <li>
+                                <a href="#" class="text-white text-decoration-none">Blog</a>
+                            </li>
+                            <li>
+                                <a href="#" class="text-white text-decoration-none">Careers</a>
+                            </li>
+                            <li>
+                                <a href="#" class="text-white text-decoration-none">Press</a>
+                            </li>
+                            <li>
+                                <a href="#" class="text-white text-decoration-none">Contact Us</a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    
+                    <div class="col-md-2">
+                        <h6 class="fw-bold">For patients</h6>
+                        <ul class="list-unstyled">
+                            <li>
+                                <a href="#" class="text-white text-decoration-none">Search for doctors</a>
+                            </li>
+                            <li>
+                                <a href="#" class="text-white text-decoration-none">Search for clinics</a>
+                            </li>
+                            <li>
+                                <a href="#" class="text-white text-decoration-none">Search for hospitals</a>
+                            </li>
+                            <li>
+                                <a href="#" class="text-white text-decoration-none">Book Diagnostic Tests</a>
+                            </li>
+                            <li>
+                                <a href="#" class="text-white text-decoration-none">Book Full Body Checkups</a>
+                            </li>
+                            <li>
+                                <a href="#" class="text-white text-decoration-none">Read health articles</a>
+                            </li>
+                        </ul>
+                    </div>
+
+                
+                    <div class="col-md-2">
+                        <h6 class="fw-bold">For doctors</h6>
+                        <ul class="list-unstyled">
+                            <li>
+                                <a href="#" class="text-white text-decoration-none">Healthly Profile</a>
+                            </li>
+                        </ul>
+
+                        <h6 class="fw-bold mt-3">For clinics</h6>
+                        <ul class="list-unstyled">
+                            <li>
+                                <a href="#" class="text-white text-decoration-none">Ray by Healthly</a>
+                            </li>
+                            <li>
+                                <a href="#" class="text-white text-decoration-none">Healthly Reach</a>
+                            </li>
+                            <li>
+                                <a href="#" class="text-white text-decoration-none">Ray Tab</a>
+                            </li>
+                            <li>
+                                <a href="#" class="text-white text-decoration-none">Healthly Pro</a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="col-md-2">
+                        <h6 class="fw-bold">For hospitals</h6>
+                        <ul class="list-unstyled">
+                            <li>
+                                <a href="#" class="text-white text-decoration-none">Insta by Healthly</a>
+                            </li>
+                            <li>
+                                <a href="#" class="text-white text-decoration-none">Qikwell by Healthly</a>
+                            </li>
+                            <li>
+                                <a href="#" class="text-white text-decoration-none">Healthly Profile</a>
+                            </li>
+                            <li>
+                                <a href="#" class="text-white text-decoration-none">Healthly Reach</a>
+                            </li>
+                            <li>
+                                <a href="#" class="text-white text-decoration-none">Healthly Drive</a>
+                            </li>
+                        </ul>
+
+                        <h6 class="fw-bold mt-3">For Corporates</h6>
+                        <ul class="list-unstyled">
+                            <li>
+                                <a href="#" class="text-white text-decoration-none">Wellness Plans</a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="col-md-2">
+                        <h6 class="fw-bold">More</h6>
+                        <ul class="list-unstyled">
+                            <li>
+                                <a href="#" class="text-white text-decoration-none">Help</a>
+                            </li>
+                            <li>
+                                <a href="#" class="text-white text-decoration-none">Developers</a>
+                            </li>
+                            <li>
+                                <a href="#" class="text-white text-decoration-none">Privacy Policy</a>
+                            </li>
+                            <li>
+                                <a href="#" class="text-white text-decoration-none">Terms & Conditions</a>
+                            </li>
+                            <li>
+                                <a href="#" class="text-white text-decoration-none">Healthcare Directory</a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="col-md-2">
+                        <h6 class="fw-bold">Social</h6>
+                        <ul class="list-unstyled">
+                            <li>
+                                <a href="#" class="text-white text-decoration-none">Facebook</a>
+                            </li>
+                            <li>
+                                <a href="#" class="text-white text-decoration-none">Twitter</a>
+                            </li>
+                            <li>
+                                <a href="#" class="text-white text-decoration-none">LinkedIn</a>
+                            </li>
+                            <li>
+                                <a href="#" class="text-white text-decoration-none">Youtube</a>
+                            </li>
+                            <li>
+                                <a href="#" class="text-white text-decoration-none">Github</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="text-center mt-4">
+                    <h2 class="fw-bold">Healthly</h2>
+                    <p class="mb-0 small">
+                        Copyright © 2017, Healthly. All rights reserved.
+                    </p>
+                </div>
+            </div>
+        </footer>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 2000,
+            once: true,
+        });
+    </script>
+</body>
+
+</html>
